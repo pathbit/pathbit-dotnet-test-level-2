@@ -1,8 +1,19 @@
 # Recrutamento PATHBIT - Desafio de Desenvolvimento .NET Level 2
 
+[Português (Brasil)](README.md) · [English](README.en.md) · [Español](README.es.md)
+
 ## Introdução
 
 Desenvolva uma solução em C# .NET 8 (ou superior) composta por uma WebAPI, uma WebApplication e um Serviço para disparo de emails.
+
+## Pré-requisitos
+
+Este repositório contém o enunciado. Crie sua própria solução com os três projetos descritos abaixo.
+
+- **SDK do .NET 8 ou superior.** Instale o SDK e confira as versões disponíveis com `dotnet --list-sdks`. Para a interface, instale as ferramentas do framework que você escolher, quando ele exigir. [Baixar o SDK do .NET](https://dotnet.microsoft.com/download)
+- **Git.** Use para versionar a solução e entregar o link do repositório. [Baixar Git](https://git-scm.com/downloads)
+- **MongoDB e RabbitMQ.** Para cada serviço, escolha a opção hospedada ou em contêiner local. Use MongoDB Atlas ou MongoDB em Docker para o banco. Use CloudAMQP ou RabbitMQ em Docker para a fila. Instale Docker se escolher contêineres locais. [MongoDB Atlas](https://www.mongodb.com/free-cloud-database) · [MongoDB em Docker](https://www.mongodb.com/docs/manual/administration/install-community-docker/) · [CloudAMQP](https://www.cloudamqp.com/) · [Imagem oficial do RabbitMQ](https://hub.docker.com/_/rabbitmq) · [Instalar Docker](https://docs.docker.com/get-started/get-docker/)
+- **Envio de e-mail e consulta de CEP.** Prepare o acesso a um dos provedores de e-mail, SendGrid ou Mailgun. Durante o cadastro, a API consulta o ViaCEP. [SendGrid](https://www.twilio.com/en-us/sendgrid) · [Mailgun](https://www.mailgun.com/) · [ViaCEP](https://viacep.com.br/)
 
 ## Especificação
 
@@ -69,7 +80,13 @@ O cadastro do cliente será dividido em 4 partes:
     Equipe PATHBIT
     ```
 
-- Use [SendGrid](https://sendgrid.com/free/) ou [Mailgun](https://signup.mailgun.com/new/signup) para envio dos emails.
+- Use [SendGrid](https://www.twilio.com/en-us/sendgrid) ou [Mailgun](https://signup.mailgun.com/new/signup) para envio dos emails.
+
+## Como conferir sua solução
+
+- Inicie a API, a aplicação web e o serviço de e-mail conforme o README da sua solução. Confira a comunicação com o MongoDB e a fila `cadastro.em.analise.email`.
+- Com dados fictícios, percorra as quatro etapas e confirme que um cadastro válido grava os dados e leva à tela de cadastro em análise. Experimente também um cadastro que falhe em uma das validações descritas no enunciado.
+- Após concluir um cadastro válido, confira a publicação da mensagem e o envio do e-mail pelo serviço. Use um endereço de teste que você controla para verificar o conteúdo da notificação.
 
 ## Entrega
 
@@ -83,16 +100,16 @@ Boa sorte!
 
 ---
 
-## Contribuições e proteção de branches
+## Contributing and Branch Protection
 
-Para sugerir correções no enunciado, abra uma [issue](https://github.com/pathbit/pathbit-dotnet-test-level-2/issues) ou envie um pull request para `master`. Para entregar a solução, siga as instruções da seção [Entrega](#entrega).
+Para sugerir correções no enunciado, abra uma [issue](https://github.com/pathbit/pathbit-dotnet-test-level-2/issues) ou envie um pull request do seu fork para `master` e aguarde a revisão. Para entregar a solução, siga as instruções da seção [Entrega](#entrega).
 
 ---
 
-## 📄 Licença
+## 📄 License
 
 Este repositório não inclui um arquivo de licença. Para dúvidas sobre o uso ou a redistribuição do enunciado, consulte a Pathbit.
 
 ---
 
-Developed with ❤️ by [Pathbit](https://pathbit.co/)
+Developed with ❤️ by [Pathbit](https://www.pathbit.com.br/)
