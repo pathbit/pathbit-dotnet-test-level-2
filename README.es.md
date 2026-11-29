@@ -96,7 +96,9 @@ Al terminar el desafío, organiza el código en un repositorio Git y envía el e
 
 ## Ejemplo
 
-<img width="1061" height="610" alt="Ejemplo" src="https://github.com/user-attachments/assets/3a5d42ab-2ebb-407a-8d31-150b7d01a5fd" />
+![Flujo de registro con almacenamiento, una cola RabbitMQ y envío de correo](https://github.com/user-attachments/assets/3a5d42ab-2ebb-407a-8d31-150b7d01a5fd)
+
+En este ejemplo, la API guarda el registro y publica un mensaje en RabbitMQ. El consumidor envía el correo y actualiza el estado. El diagrama usa SendGrid, una de las opciones del enunciado.
 
 ---
 

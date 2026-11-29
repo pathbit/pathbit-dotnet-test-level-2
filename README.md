@@ -96,7 +96,9 @@ Boa sorte!
 
 ## Exemplo
 
-<img width="1061" height="610" alt="image" src="https://github.com/user-attachments/assets/3a5d42ab-2ebb-407a-8d31-150b7d01a5fd" />
+![Fluxo de cadastro com armazenamento, fila RabbitMQ e envio de e-mail](https://github.com/user-attachments/assets/3a5d42ab-2ebb-407a-8d31-150b7d01a5fd)
+
+No exemplo, a API grava o cadastro e publica a mensagem no RabbitMQ. O consumidor envia o e-mail e atualiza o status. O diagrama usa SendGrid, uma das opções do enunciado.
 
 ---
 

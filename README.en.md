@@ -96,7 +96,9 @@ Good luck!
 
 ## Example
 
-<img width="1061" height="610" alt="Example" src="https://github.com/user-attachments/assets/3a5d42ab-2ebb-407a-8d31-150b7d01a5fd" />
+![Registration flow with storage, a RabbitMQ queue, and email delivery](https://github.com/user-attachments/assets/3a5d42ab-2ebb-407a-8d31-150b7d01a5fd)
+
+In this example, the API stores the registration and publishes a message to RabbitMQ. The consumer sends the email and updates the status. The diagram uses SendGrid, one of the options in the brief.
 
 ---
 
